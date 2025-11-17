@@ -1,0 +1,251 @@
+{
+    "summary": {
+        "Total Income": "\u20b98,347.00",
+        "Total Spent": "\u20b97,616.20",
+        "Net Balance": "\u20b9730.80",
+        "Start Date": "2025-10-01 00:00:00",
+        "End Date": "2025-10-28 00:00:00",
+        "Average Daily Spend": "\u20b9272.01",
+        "Top Category": "Others",
+        "Top Category Spend": "\u20b97,130.00"
+    },
+    "insights": [
+        "You made multiple transactions above \u20b91000 \u2014 try to spread out large spends.",
+        "Your highest spend merchant is sambitsaraf with \u20b98000.00.",
+        "Your highest category is Others with \u20b915477.00 spent.",
+        "You spend most during 0:00 hours.",
+        "Recurring merchants: akash pani, sambitsaraf",
+        "You made multiple large-value transactions above \u20b91000."
+    ],
+    "risk": {
+        "risk_label": 1,
+        "forecast_amount": 8225.496000000001,
+        "risk_prob": 0.7
+    },
+    "monthly": [
+        {
+            "year_month": "2025-10",
+            "credit": 8347.0,
+            "debit": 7616.2,
+            "net": 730.8000000000002
+        }
+    ],
+    "transactions": [
+        {
+            "date": "2025-10-01",
+            "timestamp": "2025-10-01",
+            "merchant": "akash pani",
+            "amount": 90.0,
+            "upi_id": null,
+            "type": "credit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Others",
+            "year_month": "2025-10"
+        },
+        {
+            "date": "2025-10-06",
+            "timestamp": "2025-10-06",
+            "merchant": "biks brewsand cafe",
+            "amount": 70.0,
+            "upi_id": null,
+            "type": "debit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Food",
+            "year_month": "2025-10"
+        },
+        {
+            "date": "2025-10-08",
+            "timestamp": "2025-10-08",
+            "merchant": "akash pani",
+            "amount": 121.0,
+            "upi_id": null,
+            "type": "credit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Others",
+            "year_month": "2025-10"
+        },
+        {
+            "date": "2025-10-12",
+            "timestamp": "2025-10-12",
+            "merchant": "sagarkumar",
+            "amount": 108.0,
+            "upi_id": null,
+            "type": "debit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Others",
+            "year_month": "2025-10"
+        },
+        {
+            "date": "2025-10-13",
+            "timestamp": "2025-10-13",
+            "merchant": "sambitsaraf",
+            "amount": 2000.0,
+            "upi_id": null,
+            "type": "credit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Others",
+            "year_month": "2025-10"
+        },
+        {
+            "date": "2025-10-13",
+            "timestamp": "2025-10-13",
+            "merchant": "sagarkumar",
+            "amount": 40.0,
+            "upi_id": null,
+            "type": "debit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Others",
+            "year_month": "2025-10"
+        },
+        {
+            "date": "2025-10-14",
+            "timestamp": "2025-10-14",
+            "merchant": "akash pani",
+            "amount": 30.0,
+            "upi_id": null,
+            "type": "debit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Others",
+            "year_month": "2025-10"
+        },
+        {
+            "date": "2025-10-14",
+            "timestamp": "2025-10-14",
+            "merchant": "adityaraj",
+            "amount": 76.0,
+            "upi_id": null,
+            "type": "credit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Others",
+            "year_month": "2025-10"
+        },
+        {
+            "date": "2025-10-18",
+            "timestamp": "2025-10-18",
+            "merchant": "sambitsaraf",
+            "amount": 2000.0,
+            "upi_id": null,
+            "type": "credit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Others",
+            "year_month": "2025-10"
+        },
+        {
+            "date": "2025-10-18",
+            "timestamp": "2025-10-18",
+            "merchant": "akash pani",
+            "amount": 650.0,
+            "upi_id": null,
+            "type": "debit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Others",
+            "year_month": "2025-10"
+        },
+        {
+            "date": "2025-10-21",
+            "timestamp": "2025-10-21",
+            "merchant": "biks brewsand cafe",
+            "amount": 200.0,
+            "upi_id": null,
+            "type": "debit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Food",
+            "year_month": "2025-10"
+        },
+        {
+            "date": "2025-10-22",
+            "timestamp": "2025-10-22",
+            "merchant": "sambitsaraf",
+            "amount": 4000.0,
+            "upi_id": null,
+            "type": "credit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Others",
+            "year_month": "2025-10"
+        },
+        {
+            "date": "2025-10-22",
+            "timestamp": "2025-10-22",
+            "merchant": "adityaraj",
+            "amount": 60.0,
+            "upi_id": null,
+            "type": "credit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Others",
+            "year_month": "2025-10"
+        },
+        {
+            "date": "2025-10-25",
+            "timestamp": "2025-10-25",
+            "merchant": "zomato",
+            "amount": 192.2,
+            "upi_id": null,
+            "type": "debit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Food",
+            "year_month": "2025-10"
+        },
+        {
+            "date": "2025-10-27",
+            "timestamp": "2025-10-27",
+            "merchant": "mr prakashkumarbehera",
+            "amount": 40.0,
+            "upi_id": null,
+            "type": "debit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Others",
+            "year_month": "2025-10"
+        },
+        {
+            "date": "2025-10-27",
+            "timestamp": "2025-10-27",
+            "merchant": "mr ramakrushna sahu",
+            "amount": 50.0,
+            "upi_id": null,
+            "type": "debit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Others",
+            "year_month": "2025-10"
+        },
+        {
+            "date": "2025-10-27",
+            "timestamp": "2025-10-27",
+            "merchant": "tribenisnacks",
+            "amount": 24.0,
+            "upi_id": null,
+            "type": "debit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Food",
+            "year_month": "2025-10"
+        },
+        {
+            "date": "2025-10-28",
+            "timestamp": "2025-10-28",
+            "merchant": "vinitasinha",
+            "amount": 6212.0,
+            "upi_id": null,
+            "type": "debit",
+            "mode": "UPI",
+            "user_id": 1,
+            "category": "Others",
+            "year_month": "2025-10"
+        }
+    ]
+}

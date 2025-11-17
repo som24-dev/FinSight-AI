@@ -1,0 +1,19 @@
+date,timestamp,merchant,amount,upi_id,type,mode,user_id,category,year_month
+2025-10-01,2025-10-01,akash pani,90.0,,credit,UPI,1,Others,2025-10
+2025-10-06,2025-10-06,biks brewsand cafe,70.0,,debit,UPI,1,Food,2025-10
+2025-10-08,2025-10-08,akash pani,121.0,,credit,UPI,1,Others,2025-10
+2025-10-12,2025-10-12,sagarkumar,108.0,,debit,UPI,1,Others,2025-10
+2025-10-13,2025-10-13,sambitsaraf,2000.0,,credit,UPI,1,Others,2025-10
+2025-10-13,2025-10-13,sagarkumar,40.0,,debit,UPI,1,Others,2025-10
+2025-10-14,2025-10-14,akash pani,30.0,,debit,UPI,1,Others,2025-10
+2025-10-14,2025-10-14,adityaraj,76.0,,credit,UPI,1,Others,2025-10
+2025-10-18,2025-10-18,sambitsaraf,2000.0,,credit,UPI,1,Others,2025-10
+2025-10-18,2025-10-18,akash pani,650.0,,debit,UPI,1,Others,2025-10
+2025-10-21,2025-10-21,biks brewsand cafe,200.0,,debit,UPI,1,Food,2025-10
+2025-10-22,2025-10-22,sambitsaraf,4000.0,,credit,UPI,1,Others,2025-10
+2025-10-22,2025-10-22,adityaraj,60.0,,credit,UPI,1,Others,2025-10
+2025-10-25,2025-10-25,zomato,192.2,,debit,UPI,1,Food,2025-10
+2025-10-27,2025-10-27,mr prakashkumarbehera,40.0,,debit,UPI,1,Others,2025-10
+2025-10-27,2025-10-27,mr ramakrushna sahu,50.0,,debit,UPI,1,Others,2025-10
+2025-10-27,2025-10-27,tribenisnacks,24.0,,debit,UPI,1,Food,2025-10
+2025-10-28,2025-10-28,vinitasinha,6212.0,,debit,UPI,1,Others,2025-10
